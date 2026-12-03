@@ -8,5 +8,9 @@
 
 ## Requirements
 ```bash
-pip install numpy matplotlib jupyter
+pip install -r requirements.txt
+```
+หรือติดตั้งโดยตรง:
+```bash
+pip install numpy matplotlib jupyter plotly ipympl
 ```
