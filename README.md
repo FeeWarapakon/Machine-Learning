@@ -1,11 +1,11 @@
 # Supervised Machine Learning
 
-รวมแบบฝึกหัดและแล็บปฏิบัติการสำหรับวิชา **Supervised Machine Learning**
+รวมแบบฝึกหัดและแล็บปฏิบัติการสำหรับวิชา **Supervised Machine Learning** *(เลขลำดับแล็บอ้างอิงตาม Coursera โดย Lab 01 เป็นบทนำการใช้งาน Python/Jupyter)*
 
 ## Contents
-- [lab1_model_representation.ipynb](./lab1_model_representation.ipynb) — Model Representation: Linear Regression with One Variable (Housing Price Prediction)
-- [lab2_cost_function.ipynb](./lab2_cost_function.ipynb) — Cost Function: Squared Error Cost, Intuition, Contour Plot & 3D Surface
-- [lab3_gradient_descent.ipynb](./lab3_gradient_descent.ipynb) — Gradient Descent: Batch Gradient Descent, Quiver Plot, Path Visualization & Learning Rate
+- [lab2_model_representation.ipynb](./lab2_model_representation.ipynb) — Model Representation: Linear Regression with One Variable (Housing Price Prediction)
+- [lab3_cost_function.ipynb](./lab3_cost_function.ipynb) — Cost Function: Squared Error Cost, Interactive Slider, Contour Plot & 3D Surface
+- [lab4_gradient_descent.ipynb](./lab4_gradient_descent.ipynb) — Gradient Descent: Batch Gradient Descent, Quiver Plot, Interactive Path & Learning Rate
 
 ## Requirements
 ```bash
@@ -13,5 +13,10 @@ pip install -r requirements.txt
 ```
 หรือติดตั้งโดยตรง:
 ```bash
-pip install numpy matplotlib jupyter plotly ipympl
+pip install "numpy>=1.24" "matplotlib>=3.5" jupyter "plotly>=5" "nbformat>=4.2.0" ipympl
 ```
+
+## How to Run
+1. เปิดโฟลเดอร์นี้ใน **VS Code** หรือ **JupyterLab**
+2. เลือก Python Kernel ที่ติดตั้งแพ็กเกจใน `requirements.txt` ไว้แล้ว
+3. กด **Restart Kernel → Run All** เพื่อให้กราฟโต้ตอบ (`Plotly` และ `ipympl`) แสดงผลครบทุก Cell
