@@ -7,6 +7,7 @@
 - [lab3_cost_function.ipynb](./lab3_cost_function.ipynb) — Cost Function: Squared Error Cost, Interactive Slider, Contour Plot & 3D Surface
 - [lab4_gradient_descent.ipynb](./lab4_gradient_descent.ipynb) — Gradient Descent: Batch Gradient Descent, Quiver Plot, Interactive Path & Learning Rate
 - [lab5_numpy_vectorization.ipynb](./lab5_numpy_vectorization.ipynb) — Python, NumPy & Vectorization: 1-D Vectors, 2-D Matrices, Indexing/Slicing, Dot Product & Speed Benchmark
+- [lab6_multiple_variable_linear_regression.ipynb](./lab6_multiple_variable_linear_regression.ipynb) — Multiple Variable Linear Regression: Multiple Features, Vectorized Prediction, Cost & Gradient Descent
 - [Homework/Homework1.py](./Homework/Homework1.py) — Homework 1: Vectorized Cost Function & Gradient Descent (Interactive 3-Panel Dashboard)
 
 ## Requirements
