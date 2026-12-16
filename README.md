@@ -9,6 +9,7 @@
 - [lab5_numpy_vectorization.ipynb](./lab5_numpy_vectorization.ipynb) — Python, NumPy & Vectorization: 1-D Vectors, 2-D Matrices, Indexing/Slicing, Dot Product & Speed Benchmark
 - [lab6_multiple_variable_linear_regression.ipynb](./lab6_multiple_variable_linear_regression.ipynb) — Multiple Variable Linear Regression: Multiple Features, Vectorized Prediction, Cost & Gradient Descent
 - [lab7_feature_scaling_and_learning_rate.ipynb](./lab7_feature_scaling_and_learning_rate.ipynb) — Feature Scaling & Learning Rate: Z-score Normalization, Convergence Diagnosis & Cost Contours
+- [lab9_sklearn_linear_regression.ipynb](./lab9_sklearn_linear_regression.ipynb) — Linear Regression using Scikit-Learn: StandardScaler & SGDRegressor
 - [Homework/Homework1.py](./Homework/Homework1.py) — Homework 1: Vectorized Cost Function & Gradient Descent (Interactive 3-Panel Dashboard)
 
 ## Requirements
@@ -17,7 +18,7 @@ pip install -r requirements.txt
 ```
 หรือติดตั้งโดยตรง:
 ```bash
-pip install "numpy>=1.24" "matplotlib>=3.5" jupyter "plotly>=5" "nbformat>=4.2.0" ipympl
+pip install "numpy>=1.24" "matplotlib>=3.5" jupyter "plotly>=5" "nbformat>=4.2.0" ipympl "scikit-learn>=1.3"
 ```
 
 ## How to Run

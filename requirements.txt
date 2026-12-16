@@ -4,3 +4,4 @@ jupyter
 plotly>=5
 nbformat>=4.2.0
 ipympl
+scikit-learn>=1.3
