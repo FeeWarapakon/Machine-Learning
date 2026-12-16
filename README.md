@@ -8,6 +8,7 @@
 - [lab4_gradient_descent.ipynb](./lab4_gradient_descent.ipynb) — Gradient Descent: Batch Gradient Descent, Quiver Plot, Interactive Path & Learning Rate
 - [lab5_numpy_vectorization.ipynb](./lab5_numpy_vectorization.ipynb) — Python, NumPy & Vectorization: 1-D Vectors, 2-D Matrices, Indexing/Slicing, Dot Product & Speed Benchmark
 - [lab6_multiple_variable_linear_regression.ipynb](./lab6_multiple_variable_linear_regression.ipynb) — Multiple Variable Linear Regression: Multiple Features, Vectorized Prediction, Cost & Gradient Descent
+- [lab7_feature_scaling_and_learning_rate.ipynb](./lab7_feature_scaling_and_learning_rate.ipynb) — Feature Scaling & Learning Rate: Z-score Normalization, Convergence Diagnosis & Cost Contours
 - [Homework/Homework1.py](./Homework/Homework1.py) — Homework 1: Vectorized Cost Function & Gradient Descent (Interactive 3-Panel Dashboard)
 
 ## Requirements
