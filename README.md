@@ -6,6 +6,7 @@
 - [lab2_model_representation.ipynb](./lab2_model_representation.ipynb) — Model Representation: Linear Regression with One Variable (Housing Price Prediction)
 - [lab3_cost_function.ipynb](./lab3_cost_function.ipynb) — Cost Function: Squared Error Cost, Interactive Slider, Contour Plot & 3D Surface
 - [lab4_gradient_descent.ipynb](./lab4_gradient_descent.ipynb) — Gradient Descent: Batch Gradient Descent, Quiver Plot, Interactive Path & Learning Rate
+- [Homework/Homework1.py](./Homework/Homework1.py) — Homework 1: Vectorized Cost Function & Gradient Descent (Interactive 3-Panel Dashboard)
 
 ## Requirements
 ```bash
