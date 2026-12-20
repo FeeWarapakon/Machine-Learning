@@ -14,6 +14,7 @@
 - [lab9b_sklearn_normal_equation.ipynb](./lab9b_sklearn_normal_equation.ipynb) — Linear Regression using Scikit-Learn: Closed-Form / Normal Equation (`LinearRegression`)
 - [lab10_classification.ipynb](./lab10_classification.ipynb) — Classification: Binary Classification, Interactive Click-to-Add-Point & Why Linear Regression Fails
 - [lab11_logistic_regression_sigmoid.ipynb](./lab11_logistic_regression_sigmoid.ipynb) — Logistic Regression & Sigmoid Function: `np.exp()`, `sigmoid(z)` & Interactive Plot
+- [lab12_decision_boundary.ipynb](./lab12_decision_boundary.ipynb) — Decision Boundary: Linear (`x0 + x1 = 3`), Interactive Sliders & Non-linear Circle Boundary
 - [Midterm.ipynb](./Midterm.ipynb) — Midterm Practice Lab: Linear Regression with One Variable (Restaurant Franchise Profit Prediction)
 - [Homework/Homework1.py](./Homework/Homework1.py) — Homework 1: Vectorized Cost Function & Gradient Descent (Interactive 3-Panel Dashboard)
 
