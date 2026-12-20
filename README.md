@@ -9,7 +9,9 @@
 - [lab5_numpy_vectorization.ipynb](./lab5_numpy_vectorization.ipynb) — Python, NumPy & Vectorization: 1-D Vectors, 2-D Matrices, Indexing/Slicing, Dot Product & Speed Benchmark
 - [lab6_multiple_variable_linear_regression.ipynb](./lab6_multiple_variable_linear_regression.ipynb) — Multiple Variable Linear Regression: Multiple Features, Vectorized Prediction, Cost & Gradient Descent
 - [lab7_feature_scaling_and_learning_rate.ipynb](./lab7_feature_scaling_and_learning_rate.ipynb) — Feature Scaling & Learning Rate: Z-score Normalization, Convergence Diagnosis & Cost Contours
+- [lab8_feature_engineering_poly_reg.ipynb](./lab8_feature_engineering_poly_reg.ipynb) — Feature Engineering & Polynomial Regression: Non-linear Features, Scaling & Degree-13 Fit
 - [lab9_sklearn_linear_regression.ipynb](./lab9_sklearn_linear_regression.ipynb) — Linear Regression using Scikit-Learn: StandardScaler & SGDRegressor
+- [lab9b_sklearn_normal_equation.ipynb](./lab9b_sklearn_normal_equation.ipynb) — Linear Regression using Scikit-Learn: Closed-Form / Normal Equation (`LinearRegression`)
 - [lab10_classification.ipynb](./lab10_classification.ipynb) — Classification: Binary Classification, Interactive Click-to-Add-Point & Why Linear Regression Fails
 - [lab11_logistic_regression_sigmoid.ipynb](./lab11_logistic_regression_sigmoid.ipynb) — Logistic Regression & Sigmoid Function: `np.exp()`, `sigmoid(z)` & Interactive Plot
 - [Midterm.ipynb](./Midterm.ipynb) — Midterm Practice Lab: Linear Regression with One Variable (Restaurant Franchise Profit Prediction)
