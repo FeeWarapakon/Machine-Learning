@@ -11,6 +11,7 @@
 - [lab7_feature_scaling_and_learning_rate.ipynb](./lab7_feature_scaling_and_learning_rate.ipynb) — Feature Scaling & Learning Rate: Z-score Normalization, Convergence Diagnosis & Cost Contours
 - [lab9_sklearn_linear_regression.ipynb](./lab9_sklearn_linear_regression.ipynb) — Linear Regression using Scikit-Learn: StandardScaler & SGDRegressor
 - [lab10_classification.ipynb](./lab10_classification.ipynb) — Classification: Binary Classification, Interactive Click-to-Add-Point & Why Linear Regression Fails
+- [lab11_logistic_regression_sigmoid.ipynb](./lab11_logistic_regression_sigmoid.ipynb) — Logistic Regression & Sigmoid Function: `np.exp()`, `sigmoid(z)` & Interactive Plot
 - [Midterm.ipynb](./Midterm.ipynb) — Midterm Practice Lab: Linear Regression with One Variable (Restaurant Franchise Profit Prediction)
 - [Homework/Homework1.py](./Homework/Homework1.py) — Homework 1: Vectorized Cost Function & Gradient Descent (Interactive 3-Panel Dashboard)
 
