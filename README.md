@@ -11,13 +11,19 @@
 - [lab7_feature_scaling_and_learning_rate.ipynb](./lab7_feature_scaling_and_learning_rate.ipynb) — Feature Scaling & Learning Rate: Z-score Normalization, Convergence Diagnosis & Cost Contours
 - [lab8_feature_engineering_poly_reg.ipynb](./lab8_feature_engineering_poly_reg.ipynb) — Feature Engineering & Polynomial Regression: Non-linear Features, Scaling & Degree-13 Fit
 - [lab9_sklearn_linear_regression.ipynb](./lab9_sklearn_linear_regression.ipynb) — Linear Regression using Scikit-Learn: StandardScaler & SGDRegressor
-- [lab9b_sklearn_normal_equation.ipynb](./lab9b_sklearn_normal_equation.ipynb) — Linear Regression using Scikit-Learn: Closed-Form / Normal Equation (`LinearRegression`)
-- [lab10_classification.ipynb](./lab10_classification.ipynb) — Classification: Binary Classification, Interactive Click-to-Add-Point & Why Linear Regression Fails
-- [lab11_logistic_regression_sigmoid.ipynb](./lab11_logistic_regression_sigmoid.ipynb) — Logistic Regression & Sigmoid Function: `np.exp()`, `sigmoid(z)` & Interactive Plot
-- [lab12_decision_boundary.ipynb](./lab12_decision_boundary.ipynb) — Decision Boundary: Linear (`x0 + x1 = 3`), Interactive Sliders & Non-linear Circle Boundary
-- [lab13_logistic_loss.ipynb](./lab13_logistic_loss.ipynb) — Logistic Loss Function: Non-convex Squared Error vs Convex Logistic Cost (3D Plotly Surfaces)
+- [lab10_sklearn_normal_equation.ipynb](./lab10_sklearn_normal_equation.ipynb) — Linear Regression using Scikit-Learn: Closed-Form / Normal Equation (`LinearRegression`)
+- [lab11_classification.ipynb](./lab11_classification.ipynb) — Classification: Binary Classification, Interactive Click-to-Add-Point & Why Linear Regression Fails
+- [lab12_logistic_regression_sigmoid.ipynb](./lab12_logistic_regression_sigmoid.ipynb) — Logistic Regression & Sigmoid Function: `np.exp()`, `sigmoid(z)` & Interactive Plot
+- [lab13_decision_boundary.ipynb](./lab13_decision_boundary.ipynb) — Decision Boundary: Linear (`x0 + x1 = 3`), Interactive Sliders & Non-linear Circle Boundary
+- [lab14_logistic_loss.ipynb](./lab14_logistic_loss.ipynb) — Logistic Loss Function: Non-convex Squared Error vs Convex Logistic Cost (3D Plotly Surfaces)
+- [lab15_logistic_cost_function.ipynb](./lab15_logistic_cost_function.ipynb) — Cost Function for Logistic Regression: Binary Cross-Entropy Implementation & Boundary Comparison
 - [Midterm.ipynb](./Midterm.ipynb) — Midterm Practice Lab: Linear Regression with One Variable (Restaurant Franchise Profit Prediction)
 - [Homework/Homework1.py](./Homework/Homework1.py) — Homework 1: Vectorized Cost Function & Gradient Descent (Interactive 3-Panel Dashboard)
+
+## Slides
+- [Slides/C1_W1.pdf](./Slides/C1_W1.pdf) — Week 1: Introduction, Linear Regression with One Variable, Cost Function & Gradient Descent
+- [Slides/C1_W2.pdf](./Slides/C1_W2.pdf) — Week 2: Multiple Features, Vectorization, Feature Scaling, Feature Engineering & Polynomial Regression
+- [Slides/C1_W3.pdf](./Slides/C1_W3.pdf) — Week 3: Classification, Logistic Regression, Decision Boundary, Cost Function, Overfitting & Regularization
 
 ## Requirements
 ```bash
