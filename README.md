@@ -18,6 +18,7 @@
 - [lab14_logistic_loss.ipynb](./lab14_logistic_loss.ipynb) — Logistic Loss Function: Non-convex Squared Error vs Convex Logistic Cost (3D Plotly Surfaces)
 - [lab15_logistic_cost_function.ipynb](./lab15_logistic_cost_function.ipynb) — Cost Function for Logistic Regression: Binary Cross-Entropy Implementation & Boundary Comparison
 - [lab16_logistic_gradient_descent.ipynb](./lab16_logistic_gradient_descent.ipynb) — Gradient Descent for Logistic Regression: 2-D Decision Boundary, Probability Heatmap & Interactive Contour Explorer
+- [lab17_sklearn_logistic_regression.ipynb](./lab17_sklearn_logistic_regression.ipynb) — Logistic Regression using Scikit-Learn: `.fit()`, `.predict()`, `.predict_proba()`, `.score()` & Decision Boundary
 - [Midterm.ipynb](./Midterm.ipynb) — Midterm Practice Lab: Linear Regression with One Variable (Restaurant Franchise Profit Prediction)
 - [Homework/Homework1.py](./Homework/Homework1.py) — Homework 1: Vectorized Cost Function & Gradient Descent (Interactive 3-Panel Dashboard)
 
